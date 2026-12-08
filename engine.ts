@@ -3,7 +3,7 @@ import { Vector2, Transform } from './mathutils.js';
 import { Player } from './player.js';
 import { RigidBody, ShapeType, CircleShape, LineShape, PolygonShape } from './physics.js';
 import { PLAYER_X, PLAYER_Y, PLAYER_WIDTH, PLAYER_HEIGHT, STROKE_COLOR, FILL_COLOR } from './constants.js';
-import { Structure } from './sructure.js';
+import { Structure } from './structure.js';
 import { Keyboard } from './input.js';
 
 class Engine {
