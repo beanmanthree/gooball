@@ -18,12 +18,14 @@ abstract class Shape {
     density: number;
     friction: number;
     restitution: number;
+    center: Vector2;
 
-    constructor(type: ShapeType, density: number = 1, friction: number = 0.5, restitution: number = 0.5) {
+    constructor(type: ShapeType, density: number = 1, friction: number = 0.5, restitution: number = 0.5, center: Vector2) {
         this.type = type;
         this.density = density;
         this.friction = friction;
         this.restitution = restitution;
+        this.center = center;
     }
 
     copy(other: Shape) : Shape {
